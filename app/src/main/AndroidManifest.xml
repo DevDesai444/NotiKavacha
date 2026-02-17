@@ -1,0 +1,36 @@
+<manifest package="com.example.ekavacha"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar"
+        android:label="NotiKavacha">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".LinkHandlerActivity"
+            android:exported="true"
+            android:launchMode="singleTask">
+            <intent-filter android:label="NotiKavacha">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="http" />
+                <data android:scheme="https" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".UnsafeLinkDialogActivity"
+            android:theme="@style/DialogTheme"
+            android:exported="true"
+            android:launchMode="singleTop"/>
+    </application>
+</manifest>

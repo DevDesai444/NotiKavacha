@@ -1,0 +1,6 @@
+<resources>
+    <style name="DialogTheme" parent="Theme.MaterialComponents.Dialog.Alert">
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowBackground">@android:color/white</item>
+    </style>
+</resources>
